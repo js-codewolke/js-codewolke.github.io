@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – Hausy</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 760px; margin: 2.5rem auto; padding: 0 1.25rem; color: #1f2328; line-height: 1.6; }
+  h1 { margin-bottom: .25rem; }
+  h2 { margin-top: 2.2rem; border-bottom: 1px solid #d1d9e0; padding-bottom: .3rem; }
+  h3 { margin-top: 1.4rem; }
+  .sub { color: #59636e; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { border: 1px solid #d1d9e0; padding: .45rem .6rem; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
+  a { color: #0969da; }
+  footer { margin-top: 3rem; color: #59636e; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>Datenschutzerklärung für Hausy</h1>
+<p class="sub">App „Hausy – Gamify Your Household“ (Android, de.codeclash.hausy) · Stand: 25. Dezember 2026</p>
+
+<h2>1. Verantwortlicher</h2>
+<p>Jonas Nicolaj Schmitz (Codewolke)<br>
+Neusser Str. 47<br>
+47798 Krefeld<br>
+Deutschland<br>
+E-Mail: <a href="mailto:js.codewolke@gmail.com">js.codewolke@gmail.com</a></p>
+
+<h2>2. Überblick</h2>
+<p>Hausy ist eine App, mit der ein Haushalt Hausarbeit erfasst, Punkte sammelt und Termine, Ausgaben und Essen gemeinsam plant. Für die Nutzung ist kein Konto mit Namen, E-Mail-Adresse oder Telefonnummer nötig. Die App meldet jedes Gerät anonym an und ordnet es einem Haushalt zu, dem Sie mit Haushalts-ID und Passwort beitreten.</p>
+<p>Die App zeigt Werbung (Google AdMob). Mit einem kostenpflichtigen Abo können Sie die Werbung für Ihren ganzen Haushalt abschalten.</p>
+
+<h2>3. Welche Daten wir verarbeiten</h2>
+
+<h3>3.1 Anonyme Anmeldung</h3>
+<p>Beim ersten Start meldet sich die App über Google Firebase Authentication anonym an. Dabei entsteht eine zufällige Nutzerkennung, die nicht mit Ihrem Namen oder Ihrem Google-Konto verknüpft ist. Sie dient dazu, Ihr Gerät einem Haushalt zuzuordnen und fremde Zugriffe zu verhindern.</p>
+<p>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der App).</p>
+
+<h3>3.2 Haushaltsdaten</h3>
+<p>Folgende Daten, die Sie in der App eingeben, werden in einer Firebase Realtime Database gespeichert und mit allen Mitgliedern Ihres Haushalts synchronisiert:</p>
+<ul>
+  <li>Haushalts-ID und Haushaltsname; das Haushaltspasswort nur als kryptografischer Hash</li>
+  <li>Profilnamen bzw. Spitznamen der Mitglieder und gewählte Profilbilder</li>
+  <li>erfasste Aufgaben, Zeiten und Punkte, Haushaltseinstellungen</li>
+  <li>Termine im Planer, Ausgaben in der Finanzübersicht, Essenspläne</li>
+  <li>Lob und Bitten, die Sie anderen Mitgliedern schicken</li>
+  <li>die anonymen Nutzerkennungen der Mitglieder</li>
+</ul>
+<p>Die Datenbank wird von Google in der Region europe-west1 (Belgien) betrieben. Eine Kopie der Daten wird außerdem lokal auf Ihrem Gerät gespeichert, damit die App auch ohne Verbindung funktioniert. Das Startbildschirm-Widget nutzt ausschließlich diese lokalen Daten.</p>
+<p>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.</p>
+<p>Speicherdauer: Die Daten bleiben gespeichert, bis Sie sie in der App löschen oder zurücksetzen. Geräte, die einen Haushalt 90 Tage lang nicht genutzt haben, werden automatisch aus der Mitgliederliste entfernt. Auf Anfrage löschen wir Ihren Haushalt vollständig.</p>
+
+<h3>3.3 Push-Benachrichtigungen</h3>
+<p>Wenn Sie Benachrichtigungen erlauben, erhält Ihr Gerät über Firebase Cloud Messaging ein Gerätetoken. Wir speichern es bei Ihrem Haushalt, um Ihnen Lob und Bitten von anderen Mitgliedern zuzustellen. Sie können Benachrichtigungen jederzeit in den Android-Einstellungen abschalten.</p>
+<p>Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Ihre Erlaubnis über den Android-Dialog).</p>
+
+<h3>3.4 Serverfunktionen</h3>
+<p>Das Anlegen von Haushalten, das Beitreten, Passwortänderungen, Benachrichtigungen und die Prüfung von Käufen laufen über Google Cloud Functions in der Region europe-west1 (Belgien). Um Passwörter vor Ausprobieren zu schützen, speichern wir fehlgeschlagene Beitrittsversuche je Haushalt für 15 Minuten.</p>
+<p>Rechtsgrundlage: Art. 6 Abs. 1 lit. b und f DSGVO (Sicherheit des Dienstes).</p>
+
+<h3>3.5 Werbung (Google AdMob)</h3>
+<p>In der App werden Werbebanner von Google AdMob angezeigt, einem Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Dabei kann Google unter anderem folgende Daten verarbeiten: Werbe-ID des Geräts, IP-Adresse, Gerätetyp und Betriebssystem, Spracheinstellung, ungefährer Standort aus der IP-Adresse sowie Informationen zur Interaktion mit Anzeigen.</p>
+<p>Bevor Werbung geladen wird, fragt die App über die Einwilligungsplattform von Google (User Messaging Platform), ob Sie personalisierter Werbung und dem Zugriff auf Ihr Gerät zustimmen. Ohne Einwilligung werden nur nicht personalisierte bzw. eingeschränkte Anzeigen ausgeliefert. Ihre Auswahl können Sie jederzeit in der App unter Einstellungen → „Datenschutz-Einstellungen für Werbung“ ändern. Die Werbe-ID können Sie außerdem in den Android-Einstellungen zurücksetzen oder löschen.</p>
+<p>Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG (Einwilligung); für nicht personalisierte Anzeigen Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Finanzierung der kostenlosen App).</p>
+<p>Google kann Daten auch in die USA übermitteln. Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Weitere Informationen: <a href="https://policies.google.com/technologies/partner-sites">Wie Google Daten aus Apps von Partnern verwendet</a> und <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
+<p>In Haushalten mit aktivem Werbefrei-Abo wird AdMob nicht gestartet.</p>
+
+<h3>3.6 Werbefrei-Abo (Google Play Billing)</h3>
+<p>Das Abo „Hausy werbefrei“ wird über Google Play abgeschlossen und abgerechnet. Ihre Zahlungsdaten erhält ausschließlich Google; wir sehen sie nicht. Nach dem Kauf übermittelt die App den Kaufbeleg an unseren Server. Der Server prüft ihn bei Google Play und speichert:</p>
+<ul>
+  <li>einen Hash-Wert des Kaufbelegs, die Produkt-ID und den Abo-Status mit Ablaufdatum</li>
+  <li>den Haushalt, für den das Abo gilt, und die anonyme Nutzerkennung des Käufers</li>
+</ul>
+<p>Einmal täglich gleicht der Server den Status aller Abos mit Google Play ab, damit Verlängerungen, Kündigungen und Erstattungen berücksichtigt werden. Kündigen können Sie jederzeit im Play Store unter Abos.</p>
+<p>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung) und lit. c DSGVO (steuerrechtliche Aufbewahrungspflichten, soweit anwendbar).</p>
+
+<h3>3.7 Google Play</h3>
+<p>Die App wird über Google Play vertrieben. Beim Herunterladen, bei Updates und Käufen verarbeitet Google die dafür nötigen Daten in eigener Verantwortung. Siehe <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
+
+<h2>4. Empfänger</h2>
+<table>
+  <tr><th>Dienst</th><th>Anbieter</th><th>Zweck</th></tr>
+  <tr><td>Firebase Authentication, Realtime Database, Cloud Functions, Cloud Messaging</td><td>Google Ireland Limited (Auftragsverarbeiter)</td><td>Anmeldung, Speicherung und Synchronisierung, Serverfunktionen, Push-Benachrichtigungen</td></tr>
+  <tr><td>Google AdMob mit User Messaging Platform</td><td>Google Ireland Limited</td><td>Werbung und Einwilligungsverwaltung</td></tr>
+  <tr><td>Google Play Billing</td><td>Google Ireland Limited</td><td>Abwicklung des Abos</td></tr>
+</table>
+<p>Andere Mitglieder Ihres Haushalts sehen die Haushaltsdaten aus Abschnitt 3.2. Wir verkaufen keine Daten und nutzen keine Analyse- oder Tracking-Dienste außer den hier genannten.</p>
+
+<h2>5. Berechtigungen der App</h2>
+<table>
+  <tr><th>Berechtigung</th><th>Zweck</th></tr>
+  <tr><td>Internet</td><td>Synchronisierung mit dem Haushalt, Werbung, Käufe</td></tr>
+  <tr><td>Benachrichtigungen</td><td>Lob und Bitten von Haushaltsmitgliedern</td></tr>
+  <tr><td>Vibration</td><td>Rückmeldung bei Benachrichtigungen und Aktionen</td></tr>
+  <tr><td>Werbe-ID</td><td>Auslieferung von Werbung über AdMob</td></tr>
+  <tr><td>Google Play Billing</td><td>Kauf des Werbefrei-Abos</td></tr>
+</table>
+<p>Die App greift nicht auf Kamera, Standort, Kontakte oder Ihre Dateien zu.</p>
+
+<h2>6. Ihre Rechte</h2>
+<p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO), etwa über die Datenschutz-Einstellungen für Werbung in der App.</p>
+<p>Da wir keine Namen oder E-Mail-Adressen speichern, nennen Sie uns für eine Anfrage bitte Ihre Haushalts-ID. Schreiben Sie dazu an <a href="mailto:js.codewolke@gmail.com">js.codewolke@gmail.com</a>.</p>
+<p>Wie Sie die Löschung Ihrer Daten beantragen, steht auf der Seite <a href="/datenschutz/hausy/loeschen/">Daten löschen</a>.</p>
+<p>Sie haben außerdem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, zum Beispiel bei der Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen.</p>
+
+<h2>7. Kinder</h2>
+<p>Hausy richtet sich an Haushalte und nicht gezielt an Kinder unter 16 Jahren.</p>
+
+<h2>8. Datensicherheit</h2>
+<p>Alle Verbindungen zu unseren Servern sind TLS-verschlüsselt. Zugriff auf Haushaltsdaten haben nur angemeldete Mitglieder des jeweiligen Haushalts; das wird durch Sicherheitsregeln in der Datenbank erzwungen. Haushaltspasswörter werden nur gehasht gespeichert.</p>
+
+<h2>9. Änderungen</h2>
+<p>Wir passen diese Erklärung an, wenn sich die App oder die Rechtslage ändert. Es gilt die jeweils hier veröffentlichte Fassung.</p>
+
+<footer><a href="/">Codewolke</a></footer>
+</body>
+</html>
